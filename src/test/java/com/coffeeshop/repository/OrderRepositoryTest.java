@@ -266,7 +266,7 @@ public class OrderRepositoryTest {
         assertEquals(3, orders.size());
 
         assertAll(
-                () -> assertTrue(orders.get(2).getCreatedAt()
+                () -> assertTrue(orders.get(0).getCreatedAt()
                         .isAfter(orders.get(1).getCreatedAt())),
                 () -> assertTrue(orders.get(1).getCreatedAt()
                         .isAfter(orders.get(2).getCreatedAt()))
